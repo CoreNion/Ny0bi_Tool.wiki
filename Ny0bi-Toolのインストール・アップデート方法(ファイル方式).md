@@ -30,11 +30,7 @@ Latest releaseとあるものが最新版です。
 
 なお、リリース版のリリース前後の期間は発行されない場合があります。
 
-現在このバージョンではアップデート機能は利用できません。
-
-[リリースのページ](https://github.com/CoreNion/Ny0bi_Tool/releases/)でPre-releaseと書いているものがCanary版です。
-
-Ny0bi_Tool_(コミット番号).zipをダウンロードし、解凍してください。
+[最新のCanaryをダウンロード(直リンク)](https://nightly.link/CoreNion/Ny0bi_Tool/workflows/build/develop/extension.zip)
 
 # インストールする
 
